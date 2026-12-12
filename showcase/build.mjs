@@ -1,6 +1,7 @@
 import { readFile, writeFile, mkdir, copyFile } from "node:fs/promises";
 import { execFileSync } from "node:child_process";
 import { build } from "vite";
+import { catalog } from "./catalog.mjs";
 
 const projects = JSON.parse(await readFile("projects.json", "utf8"));
 await mkdir("dist", { recursive: true });
@@ -53,7 +54,7 @@ for (const {
 const template = await readFile("template.html", "utf8");
 await writeFile(
   "dist/index.html",
-  template.replace("<!--DEMOS-->", cards.join("\n")),
+  template.replace("<!--COLLECTIONS-->", await catalog(cards)),
 );
 for (const file of [
   "site.css",

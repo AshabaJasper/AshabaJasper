@@ -1,0 +1,72 @@
+[
+  {
+    "repo": "Help_Anonymous_Project",
+    "name": "Help Anonymous",
+    "group": "Mobile",
+    "stack": "Flutter · Firebase",
+    "summary": "I led development on this team project for anonymous peer support, private conversations and access to mental health resources."
+  },
+  {
+    "repo": "akatabo",
+    "name": "Akatabo",
+    "group": "Mobile",
+    "stack": "Dart · Flutter",
+    "summary": "An offline money tracker for Uganda. Record income and spending, review mobile money fees and track progress toward savings goals."
+  },
+  {
+    "repo": "Pave-struct",
+    "name": "PaveStruct",
+    "group": "Web apps",
+    "stack": "React · TypeScript · Vite",
+    "summary": "A pavement design workflow that brings climate, traffic, materials and subgrade inputs together in structural calculations and charts."
+  },
+  {
+    "repo": "Bookstore-Inventory-API",
+    "name": "Bookstore Inventory API",
+    "group": "Backend",
+    "stack": "Java · Spring Boot · Docker",
+    "summary": "A REST API for books, authors, categories and orders. Its layered design separates the business rules from request handling and storage."
+  },
+  {
+    "repo": "Handwriting-Recognition-in-Python",
+    "name": "Handwriting Recognition",
+    "group": "Machine learning",
+    "stack": "Python · Keras · OpenCV",
+    "summary": "A neural network for recognising handwritten letters. The Python script covers image preparation and classification on the A–Z dataset."
+  },
+  {
+    "repo": "Medical-Diagnosis-with-Bayseian-Networks",
+    "name": "Medical Diagnosis with Bayesian Networks",
+    "group": "Machine learning",
+    "stack": "Python · Jupyter",
+    "summary": "An educational notebook exploring how a Bayesian network represents uncertainty and relationships between health variables."
+  },
+  {
+    "repo": "SilverVibe-Fraternity",
+    "name": "SilverVibe SACCO",
+    "group": "Web apps",
+    "stack": "Next.js · TypeScript · Tailwind CSS",
+    "summary": "A savings cooperative demo with separate views for administrators and members, plus charts for following account activity."
+  },
+  {
+    "repo": "SMART-DEBT-TRACKER",
+    "name": "SMART Debt Tracker",
+    "group": "Web apps",
+    "stack": "React · JavaScript · Tailwind CSS",
+    "summary": "A browser-based tool for comparing debt payoff strategies. It keeps financial records on the device and visualises progress over time."
+  },
+  {
+    "repo": "ram-dashboard",
+    "name": "RAM Dashboard",
+    "group": "Developer tools",
+    "stack": "PowerShell · Windows",
+    "summary": "A read-only terminal dashboard for identifying memory pressure, spotting growing processes and tracking which applications use the most RAM."
+  },
+  {
+    "repo": "Agrigrow",
+    "name": "Agrigrow",
+    "group": "Web apps",
+    "stack": "Python · HTML · CSS",
+    "summary": "An agricultural marketplace prototype with listings, a shopping cart and SMS alerts for farmers."
+  }
+]
