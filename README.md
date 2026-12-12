@@ -28,14 +28,16 @@ I design and build practical systems end to end: data pipelines and models, REST
 
 ## Open-source demos
 
-I build data and AI tools in Kampala. These four projects use public datasets or simulated workloads, so you can explore them without an account.
+[**Explore all four projects**](https://ashabajasper.github.io/AshabaJasper/) · [Vercel mirror](https://ashaba-demos.vercel.app/)
+
+These independent projects use public datasets and simulated workloads. Each demo runs in your browser without an account.
 
 | Project | What to try | Live demo |
 | --- | --- | --- |
-| [**QuorumBench**](https://github.com/AshabaJasper/quorumbench) | Compare three text classifiers on 240 transfer questions. Change the voting rule and inspect the mistakes. | [Evaluate routing ↗](https://quorumbench-ashaba.vercel.app) |
-| [**Shelfcast**](https://github.com/AshabaJasper/shelfcast) | Backtest weekly retail forecasts across eight product groups and see where repeating last week wins. | [Plan stock ↗](https://shelfcast-ashaba.vercel.app) |
-| [**TillMatch**](https://github.com/AshabaJasper/tillmatch) | Investigate a UGX 1,500 settlement gap, separate fees from missing payouts and trace duplicate references. | [Review payments ↗](https://tillmatch-ashaba.vercel.app) |
-| [**SpanRelay**](https://github.com/AshabaJasper/spanrelay) | Replay a document-processing incident and use the trace waterfall to distinguish timeouts from slow writes. | [Replay an incident ↗](https://spanrelay-ashaba.vercel.app) |
+| [**QuorumBench**](https://github.com/AshabaJasper/quorumbench) | Compare three text classifiers on 240 transfer questions. Change the voting rule and inspect the mistakes. | [Evaluate routing ↗](https://ashabajasper.github.io/AshabaJasper/quorumbench/) |
+| [**Shelfcast**](https://github.com/AshabaJasper/shelfcast) | Backtest weekly retail forecasts across eight product groups and see where repeating last week wins. | [Plan stock ↗](https://ashabajasper.github.io/AshabaJasper/shelfcast/) |
+| [**TillMatch**](https://github.com/AshabaJasper/tillmatch) | Investigate a UGX 1,500 settlement gap, separate fees from missing payouts and trace duplicate references. | [Review payments ↗](https://ashabajasper.github.io/AshabaJasper/tillmatch/) |
+| [**SpanRelay**](https://github.com/AshabaJasper/spanrelay) | Replay a document-processing incident and use the trace waterfall to distinguish timeouts from slow writes. | [Replay an incident ↗](https://ashabajasper.github.io/AshabaJasper/spanrelay/) |
 
 ## Selected projects
 
