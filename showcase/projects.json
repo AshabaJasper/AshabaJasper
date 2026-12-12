@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "quorumbench",
+    "name": "QuorumBench",
+    "area": "Applied machine learning",
+    "stack": "Python · scikit-learn · TypeScript",
+    "title": "When should a classifier ask for help?",
+    "copy": "Three classifiers vote on 240 public BANKING77 questions. Raising the cutoff from 0.50 to 0.70 prevents seven routing errors and sends 41 more questions to a reviewer.",
+    "action": "Compare voting rules",
+    "commit": "382bcbe169d22e8afe2e8a7799687360b2f388ff"
+  },
+  {
+    "slug": "shelfcast",
+    "name": "Shelfcast",
+    "area": "Forecasting",
+    "stack": "Python · Gradient boosting · React",
+    "title": "Can a model beat last week’s sales?",
+    "copy": "A rolling backtest on UCI retail data compares eight product groups over 24 weeks. Boosting wins in three. Pick a week and see how each forecast would change a stock order.",
+    "action": "Plan a stock order",
+    "commit": "83cd634fc966b17c650909a2dff531050dace76d"
+  },
+  {
+    "slug": "tillmatch",
+    "name": "TillMatch",
+    "area": "Data engineering",
+    "stack": "TypeScript · Node.js · SQLite",
+    "title": "Where did UGX 1,500 go?",
+    "copy": "Reconcile a simulated shop ledger with mobile money payouts. Follow a short payment from the sale to the provider statement, then see how a duplicate receipt affects the totals.",
+    "action": "Trace a payment",
+    "commit": "7218497769eb760a30616cf821114480bd51a8cc"
+  },
+  {
+    "slug": "spanrelay",
+    "name": "SpanRelay",
+    "area": "Observability",
+    "stack": "OpenTelemetry · TypeScript · React",
+    "title": "Is the service slow or failing?",
+    "copy": "Replay a simulated document pipeline. Two incidents have nearly identical tail latency, yet one fails 46 of 91 requests in 20 seconds. Inspect the individual service calls to find out why.",
+    "action": "Replay an incident",
+    "commit": "5502342146094645d7f5df7707bee8ee7c85f7b8"
+  }
+]
