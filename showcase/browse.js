@@ -1,52 +1,54 @@
-const sections = [...document.querySelectorAll(".collection")];
-const navigation = document.querySelector(".categories");
-
-// Collections are ordinary anchors. Back, forward and old links to an individual demo still work.
-function reveal() {
-  const target = document.getElementById(location.hash.slice(1));
-  const section = target?.closest(".collection") || sections[0];
-  for (const group of sections) group.hidden = group !== section;
-  for (const link of navigation.querySelectorAll("a")) {
-    if (link.hash === "#" + section.id)
-      link.setAttribute("aria-current", "location");
-    else link.removeAttribute("aria-current");
+// Preserve previous bookmarks while keeping navigation usable without JavaScript.
+function oldBookmark() {
+  if (location.hash === "#client-work") {
+    history.replaceState(null, "", "#projects");
+    document.querySelector("#projects").scrollIntoView();
   }
-  if (target)
-    requestAnimationFrame(() =>
-      (target === section ? navigation : target).scrollIntoView({
-        block: "start",
-      }),
-    );
 }
-window.addEventListener("hashchange", reveal);
-reveal();
 
 for (const controls of document.querySelectorAll(".controls")) {
-  const panel = controls.closest(".collection");
+  const section = controls.closest(".collection");
   const search = controls.querySelector("input");
   const select = controls.querySelector("select");
   const count = controls.querySelector("output");
-  const empty = panel.querySelector(".empty");
+  const empty = section.querySelector(".empty");
+  const more = section.querySelector(".more");
   const normalize = (value) =>
     value
       .toLowerCase()
       .replace(/[^a-z0-9]+/g, " ")
       .trim();
-  const items = [...panel.querySelectorAll("[data-type]")].map((row) => ({
+  const items = [...section.querySelectorAll("[data-type]")].map((row) => ({
     row,
     text: normalize(row.textContent + " " + row.dataset.type),
   }));
+  let expanded = false;
   function update() {
-    const words = normalize(search.value).split(" ");
+    const term = normalize(search.value);
+    const words = term.split(" ");
+    const filtering = term || select.value;
     let visible = 0;
     for (const { row, text } of items) {
       row.hidden =
-        Boolean(select.value && select.value !== row.dataset.type) ||
-        !words.every((word) => text.includes(word));
+        !!(select.value && select.value !== row.dataset.type) ||
+        !words.every((word) => text.includes(word)) ||
+        !!(
+          more &&
+          !expanded &&
+          !filtering &&
+          !row.classList.contains("feature")
+        );
       if (!row.hidden) visible++;
     }
     count.textContent = visible + " of " + items.length;
     empty.hidden = visible > 0;
+    if (more) {
+      more.hidden = !!filtering;
+      more.textContent = expanded
+        ? "Show featured projects only ↑"
+        : "Show all " + items.length + " projects ↓";
+      more.setAttribute("aria-expanded", String(expanded));
+    }
   }
   controls.hidden = false;
   search.addEventListener("input", update);
@@ -56,5 +58,19 @@ for (const controls of document.querySelectorAll(".controls")) {
     update();
     search.focus();
   });
+  more?.addEventListener("click", () => {
+    expanded = !expanded;
+    update();
+    if (expanded) {
+      const first = section.querySelector("li:not(.feature) a");
+      first.focus({ preventScroll: true });
+      first.closest("li").scrollIntoView({ block: "start" });
+    } else {
+      search.focus({ preventScroll: true });
+      section.scrollIntoView();
+    }
+  });
   update();
 }
+window.addEventListener("hashchange", oldBookmark);
+oldBookmark();

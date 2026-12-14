@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pearl-insights",
+    "name": "Pearl Insights",
+    "summary": "Explore Uganda’s census, budgets and public services by district through interactive maps and an open data API.",
+    "kind": "system",
+    "year": null,
+    "stack": ["React", "Vite"],
+    "sector": "Research",
+    "featured": true
+  },
+  {
     "slug": "hms",
     "name": "Hotel Management System (HMS)",
     "summary": "East African hotels can manage bookings, housekeeping and guest payments alongside a restaurant and bar point of sale that supports Mobile Money.",
@@ -54,16 +64,6 @@
     "featured": true
   },
   {
-    "slug": "pearl-insights",
-    "name": "Pearl Insights civic data platform",
-    "summary": "Independent civic data platform for Uganda, with explorers for census, district, budget and public-service data and an open data API.",
-    "kind": "system",
-    "year": null,
-    "stack": ["React", "Vite"],
-    "sector": "Research",
-    "featured": true
-  },
-  {
     "slug": "sickle-cell-awards-voting",
     "name": "Sickle Cell Awards 2026 voting platform",
     "summary": "Public voting platform for the 1st National Sickle Cell Awards 2026, with one vote per person per category and a private staff results dashboard.",
@@ -94,7 +94,7 @@
   {
     "slug": "persmon-ems",
     "name": "Persmon EMS",
-    "summary": "An internal system for Persmon that brings client work, deadlines, team chat, invoicing and payroll together across 29 modules.",
+    "summary": "An internal system for Persmon that brings project tasks, deadlines, team chat, invoicing and payroll together across 29 modules.",
     "kind": "system",
     "year": 2026,
     "stack": ["React", "Supabase", "Playwright"],

@@ -7,7 +7,7 @@ const kinds = {
   ecommerce: "E-commerce",
 };
 const entities = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" };
-const escape = (text) => text.replace(/[&<>"]/g, (c) => entities[c]);
+export const escape = (text) => text.replace(/[&<>"]/g, (c) => entities[c]);
 const read = async (file) => JSON.parse(await readFile(file, "utf8"));
 const arrow = '<span aria-hidden="true">↗</span>';
 
@@ -46,10 +46,10 @@ function repository({ repo, name, group, summary, stack }) {
  <p>${escape(summary)}</p><p class="stack">${escape(stack)}</p></li>`;
 }
 
-function client({ slug, name, kind, sector, year, summary, stack, featured }) {
+function project({ slug, name, kind, sector, year, summary, stack, featured }) {
   const href = "https://ashabajasper.dev/work" + (featured ? "/" : "#") + slug;
-  return `<li class="client${featured ? " feature" : ""}" data-type="${kinds[kind]}">
- ${featured ? `<a href="${href}" aria-label="Read the ${escape(name)} case study"><img loading="lazy" width="640" height="400" alt="" src="./screenshots/${slug}-640.webp"></a>` : ""}
+  return `<li class="project${slug === "pearl-insights" ? " pearl" : ""}${featured ? " feature" : ""}" data-type="${kinds[kind]}">
+ ${featured ? `<a class="preview" href="${href}" aria-label="Read the ${escape(name)} case study"><img loading="lazy" width="640" height="400" alt="" src="./screenshots/${slug}-640.webp"></a>` : ""}
  <div><p class="meta">${escape(sector)}${year ? " · " + year : ""}</p>
  <h3><a href="${href}">${escape(name)} ${arrow}</a></h3>
  <p>${escape(summary)}</p>
@@ -60,11 +60,11 @@ function client({ slug, name, kind, sector, year, summary, stack, featured }) {
 
 export async function catalog(demos) {
   const repos = await read("repositories.json"),
-    clients = await read("client-work.json");
+    projects = await read("selected.json");
   verify(repos, "repo", /^[a-zA-Z0-9._-]+$/);
-  verify(clients, "slug", /^[a-z0-9-]+$/);
+  verify(projects, "slug", /^[a-z0-9-]+$/);
   await mkdir("dist/screenshots", { recursive: true });
-  for (const row of clients) {
+  for (const row of projects) {
     if (!Object.hasOwn(kinds, row.kind))
       throw Error("Unknown project type: " + row.kind);
     if (row.featured) {
@@ -72,24 +72,21 @@ export async function catalog(demos) {
       await copyFile(file, "dist/" + file);
     }
   }
-  await copyFile("browse.js", "dist/browse.js");
-  return `<nav class="categories" aria-label="Project collections">
- <a href="#demos">Demos <span>${demos.length}</span></a>
- <a href="#repositories"><span class="category-long">GitHub projects</span><span class="category-short">Repos</span> <span>${repos.length}</span></a>
- <a href="#client-work">Client work <span>${clients.length}</span></a>
- </nav>
- <div class="collection" id="demos" aria-label="Interactive demos" role="region">${demos.join("\n")}</div>
- <div class="collection" id="repositories">
- <h2>GitHub projects</h2>
- <p>Explore the code behind my mobile apps, machine learning experiments and engineering tools.</p>
- ${tools([...new Set(repos.map((p) => p.group))], "GitHub projects")}
- <ul class="repos">${repos.map(repository).join("\n")}</ul>
- <a class="study" href="https://github.com/AshabaJasper?tab=repositories">View all repositories ${arrow}</a>
- </div>
- <div class="collection" id="client-work">
- <h2>Client work</h2>
- <p>Projects I worked on at <a href="https://persmontechnologies.com">Persmon Technologies</a> for businesses, co-operatives and non-profits. Open a project to see its entry on my portfolio.</p>
- ${tools(Object.values(kinds), "client work")}
- <ul class="clients">${clients.map(client).join("\n")}</ul>
- </div>`;
+  return `<section class="collection" id="demos">
+    <div class="heading"><h2>Open source</h2>
+    <a href="https://github.com/AshabaJasper"><svg aria-hidden="true"><use href="#git"/></svg>View on GitHub ${arrow}</a></div>
+    <div class="grid">${demos.join("\n")}</div>
+  </section>
+  <section class="collection" id="projects">
+    <h2>Selected projects</h2>
+    ${tools(Object.values(kinds), "projects")}
+    <ul class="projects grid" id="project-list">${projects.map(project).join("\n")}</ul>
+    <button class="more" hidden aria-controls="project-list" aria-expanded="false">Show more projects</button>
+  </section>
+  <section class="collection" id="repositories">
+    <h2>Repositories</h2>
+    ${tools([...new Set(repos.map((p) => p.group))], "repositories")}
+    <ul class="repos grid">${repos.map(repository).join("\n")}</ul>
+    <a class="study" href="https://github.com/AshabaJasper?tab=repositories">All GitHub repositories ${arrow}</a>
+  </section>`;
 }

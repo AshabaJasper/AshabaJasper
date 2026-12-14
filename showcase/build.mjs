@@ -1,21 +1,12 @@
-import { readFile, writeFile, mkdir, copyFile } from "node:fs/promises";
+import { readFile, writeFile, mkdir, copyFile, cp } from "node:fs/promises";
 import { execFileSync } from "node:child_process";
 import { build } from "vite";
-import { catalog } from "./catalog.mjs";
+import { catalog, escape } from "./catalog.mjs";
 
 const projects = JSON.parse(await readFile("projects.json", "utf8"));
 await mkdir("dist", { recursive: true });
 const cards = [];
-for (const {
-  slug,
-  name,
-  area,
-  stack,
-  title,
-  copy,
-  action,
-  commit,
-} of projects) {
+for (const { slug, name, summary, commit } of projects) {
   if (!/^[a-z]+$/.test(slug) || !/^[a-f0-9]{40}$/.test(commit))
     throw Error("Invalid source pin");
   const url = "https://github.com/AshabaJasper/" + slug;
@@ -43,23 +34,47 @@ for (const {
   await copyFile(root + "/docs/demo.png", "dist/" + slug + ".png");
   await copyFile(root + "/LICENSE", "dist/" + slug + "/LICENSE.txt");
   cards.push(`<article id="${slug}">
- <a class="preview" href="./${slug}/" aria-label="Open ${name}"><img width="1280" height="900" loading="lazy" src="./${slug}.png" alt="${name} interface"></a>
- <div class="body"><p class="meta">${area}</p><h2>${name}</h2>
- <h3>${title}</h3><p>${copy}</p><p class="stack">${stack}</p>
- <div class="links"><a class="primary" href="./${slug}/">${action} <span aria-hidden="true">↗</span></a>
- <a href="${url}" aria-label="${name} on GitHub">GitHub</a>
- <a href="${url}/blob/${commit}/docs/design.md" aria-label="${name} design notes">Design notes</a></div></div>
- </article>`);
+    <a class="preview" href="./${slug}/" aria-label="Open ${escape(name)}"><img width="1080" height="680" loading="lazy" src="./${slug}.png" alt="${escape(name)} interface"></a>
+    <h3><a href="./${slug}/">${escape(name)}</a></h3>
+    <p>${escape(summary)}</p>
+    <div class="links">
+      <a class="primary" href="./${slug}/" aria-label="Run ${escape(name)} demo">Demo ↗</a>
+      <a href="${url}" aria-label="${escape(name)} source code"><svg aria-hidden="true"><use href="#git"/></svg>Code</a>
+      <a href="${url}/blob/${commit}/docs/design.md">Design notes</a>
+    </div>
+  </article>`);
 }
+
+const tools = {
+  python: "Python",
+  pytorch: "PyTorch",
+  tensorflow: "TensorFlow",
+  postgresql: "Postgres",
+  typescript: "TypeScript",
+  react: "React",
+  flutter: "Flutter",
+  docker: "Docker",
+  git: "Git",
+};
+await cp("icons", "dist/icons", { recursive: true });
+const icons = Object.entries(tools)
+  .map(
+    ([icon, name]) =>
+      `<li><img src="./icons/${icon}.svg" width="34" height="34" alt="">${escape(name)}</li>`,
+  )
+  .join("\n");
 const template = await readFile("template.html", "utf8");
 await writeFile(
   "dist/index.html",
-  template.replace("<!--COLLECTIONS-->", await catalog(cards)),
+  template
+    .replace("<!--TOOLS-->", icons)
+    .replace("<!--COLLECTIONS-->", await catalog(cards)),
 );
-for (const file of [
-  "site.css",
-  "avatar.webp",
-  "Geist-Regular.ttf",
-  "OFL-Geist.txt",
-])
+const font = "node_modules/@fontsource-variable/inter/";
+await copyFile(
+  font + "files/inter-latin-wght-normal.woff2",
+  "dist/inter.woff2",
+);
+await copyFile(font + "LICENSE", "dist/OFL-Inter.txt");
+for (const file of ["site.css", "avatar.webp", "knot.js", "browse.js"])
   await copyFile(file, "dist/" + file);
