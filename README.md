@@ -1,86 +1,64 @@
 <p align="center">
-  <picture>
-    <source media="(max-width: 600px)" srcset="./assets/hero-mobile.svg" />
-    <img width="100%" src="./assets/hero.svg" alt="Ashaba Joshua Jasper — Data Science, AI/ML, and Software Engineering" />
-  </picture>
+  <a href="https://ashabajasper.github.io/AshabaJasper/">
+    <picture>
+      <source media="(max-width: 600px)" srcset="./assets/hero-mobile.svg" />
+      <img width="100%" src="./assets/hero.svg" alt="Ashaba Joshua Jasper — Open my project portfolio" />
+    </picture>
+  </a>
 </p>
+
+<h2 align="center"><a href="https://ashabajasper.github.io/AshabaJasper/">Explore my project portfolio ↗</a></h2>
 
 <p align="center">
-  Software engineer and data scientist · Kampala, Uganda<br />
-  <sub>Building analytics, applied-AI, and business systems for organisations in East Africa</sub>
+  <strong><a href="https://ashabajasper.github.io/AshabaJasper/#demos">4 live demos</a></strong> &nbsp;·&nbsp;
+  <strong><a href="https://ashabajasper.github.io/AshabaJasper/#repositories">10 repositories</a></strong> &nbsp;·&nbsp;
+  <strong><a href="https://ashabajasper.github.io/AshabaJasper/#client-work">47 client projects</a></strong>
 </p>
+
+I’m **Ashaba Joshua Jasper**, a software engineer and data scientist in Kampala, Uganda. I build software for East African businesses and non-profits, from hotel payment systems to tools for exploring Uganda’s census data.
 
 <p align="center">
-  <a href="https://ashabajasper.dev"><img src="https://img.shields.io/badge/Portfolio-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>&nbsp;
-  <a href="https://www.linkedin.com/in/ashaba-jasper-joshua/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2Ij48cGF0aCBmaWxsPSIjZmZmIiBkPSJNMTg0LjcxNSAyMTcuNjg1SDIxMy45ODVDMjE2LjE5NCAyMTcuNjg1IDIxNy45ODUgMjE1Ljg5NSAyMTcuOTg1IDIxMy42ODZMMjE4IDE1MS44NDRDMjE4IDExOS41MjEgMjExLjAzNSA5NC42NzU1IDE3My4yNjIgOTQuNjc1NUMxNTguOTAzIDk0LjE0MjMgMTQ1LjM2MiAxMDEuNTQ0IDEzOC4wNTUgMTEzLjkwNEMxMzcuOTk3IDExNC4wMDIgMTM3Ljg5MyAxMTQuMDYyIDEzNy43NzkgMTE0LjA2MkMxMzcuNjAzIDExNC4wNjIgMTM3LjQ2IDExMy45MTkgMTM3LjQ2IDExMy43NDNWMTAxLjY2QzEzNy40NiA5OS40NTExIDEzNS42NyA5Ny42NjAyIDEzMy40NiA5Ny42NjAySDEwNS42ODNDMTAzLjQ3NCA5Ny42NjAyIDEwMS42ODMgOTkuNDUxMSAxMDEuNjgzIDEwMS42NlYyMTMuNjhDMTAxLjY4MyAyMTUuODkgMTAzLjQ3NCAyMTcuNjggMTA1LjY4MyAyMTcuNjhIMTM0Ljk1MUMxMzcuMTYgMjE3LjY4IDEzOC45NTEgMjE1Ljg5IDEzOC45NTEgMjEzLjY4VjE1OC4zMDdDMTM4Ljk1MSAxNDIuNjUgMTQxLjkyMSAxMjcuNDg3IDE2MS4zMzIgMTI3LjQ4N0MxODAuNDY3IDEyNy40ODcgMTgwLjcxNSAxNDUuNDAzIDE4MC43MTUgMTU5LjMyMVYyMTMuNjg1QzE4MC43MTUgMjE1Ljg5NCAxODIuNTA2IDIxNy42ODUgMTg0LjcxNSAyMTcuNjg1WiIvPjxwYXRoIGZpbGw9IiNmZmYiIGQ9Ik0zOCA1OS42Mjc1QzM4IDcxLjQ5MjEgNDcuNzY3NSA4MS4yNTM5IDU5LjYzMjEgODEuMjUzOUM3MS40OTQ0IDgxLjI1MjggODEuMjU1MSA3MS40ODUzIDgxLjI1NTEgNTkuNjIzQzgxLjI1MjggNDcuNzYwNyA3MS40OTEgMzggNTkuNjI3NSAzOEM0Ny43NjMgMzggMzggNDcuNzYzIDM4IDU5LjYyNzVaIi8%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTQ0Ljk1ODggMjE3LjY4NUg3NC4yNjU5Qzc2LjQ3NTEgMjE3LjY4NSA3OC4yNjU5IDIxNS44OTQgNzguMjY1OSAyMTMuNjg1VjEwMS42NkM3OC4yNjU5IDk5LjQ1MTEgNzYuNDc1MSA5Ny42NjAyIDc0LjI2NTkgOTcuNjYwMkg0NC45NTg4QzQyLjc0OTcgOTcuNjYwMiA0MC45NTg4IDk5LjQ1MTEgNDAuOTU4OCAxMDEuNjZWMjEzLjY4NUM0MC45NTg4IDIxNS44OTQgNDIuNzQ5NyAyMTcuNjg1IDQ0Ljk1ODggMjE3LjY4NVoiLz48L3N2Zz4%3D&logoColor=white" alt="LinkedIn" /></a>&nbsp;
-  <a href="https://x.com/ashaba_jasper"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>&nbsp;
-  <a href="mailto:ashabajasper@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>&nbsp;
-  <a href="https://g.dev/ashaba_jasper"><img src="https://img.shields.io/badge/Google_Developers-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Developer profile" /></a>
+  <a href="mailto:ashabajasper@gmail.com">Email me</a> ·
+  <a href="https://www.linkedin.com/in/ashaba-jasper-joshua/">LinkedIn</a> ·
+  <a href="https://ashabajasper.dev">Personal website</a>
 </p>
 
-## About
+## Interactive demos
 
-I design and build practical systems end to end: data pipelines and models, REST APIs, and full-stack web applications. My work sits at the intersection of data science, applied AI, and software engineering, with a focus on tools that solve real operational problems for businesses, co-operatives, and non-profits.
+Try these independent open-source projects in your browser. They use public datasets or simulated workloads and require no sign-in.
 
-- **Currently:** running a technology consultancy, [Persmon Technologies](https://persmontechnologies.com), and building [Learnnovate](https://github.com/Learnnovate-Africa), a non-profit that teaches technology skills.
-- **Education:** BSc Computer Science (First Class Honours), Uganda Christian University.
-- **Exploring:** MLOps, data engineering, and production-grade applied AI.
+- **[QuorumBench ↗](https://ashabajasper.github.io/AshabaJasper/quorumbench/)** · [Source](https://github.com/AshabaJasper/quorumbench)<br />
+  Change how three classifiers vote on 240 support questions. See which mistakes a stricter rule catches and how many more questions go to human review.
+- **[Shelfcast ↗](https://ashabajasper.github.io/AshabaJasper/shelfcast/)** · [Source](https://github.com/AshabaJasper/shelfcast)<br />
+  Gradient boosting beat a simple forecast based on last week’s sales in just three of eight product groups. Compare bags with jars and see how the forecast changes a stock order.
+- **[TillMatch ↗](https://ashabajasper.github.io/AshabaJasper/tillmatch/)** · [Source](https://github.com/AshabaJasper/tillmatch)<br />
+  A shop records UGX 50,000 but receives UGX 48,500. Trace the mobile money transactions to see when a fee explains the difference and when to investigate.
+- **[SpanRelay ↗](https://ashabajasper.github.io/AshabaJasper/spanrelay/)** · [Source](https://github.com/AshabaJasper/spanrelay)<br />
+  Two incidents have nearly identical response times. Follow the request traces to see why an OCR timeout causes failures while a slow archive still completes.
 
-## Open-source demos
+## Client work
 
-[**Explore all four projects**](https://ashabajasper.github.io/AshabaJasper/) · [Vercel mirror](https://ashaba-demos.vercel.app/)
+Through [Persmon Technologies](https://persmontechnologies.com), I work with businesses, co-operatives and non-profits. These case studies show how people use the systems I’ve worked on.
 
-These independent projects use public datasets and simulated workloads. Each demo runs in your browser without an account.
+- **[Pearl Insights](https://ashabajasper.dev/work/pearl-insights)** lets researchers explore census, budget and public service data by district in Uganda. Developers can access the data through an open API.
+- **[Hotel Management System](https://ashabajasper.dev/work/hms)** brings bookings, housekeeping and guest payments together with a restaurant and bar point of sale that accepts mobile money.
+- **[Uganda Bookshop](https://ashabajasper.dev/work/uganda-bookshop)** lets readers search the catalogue, order books and track purchases from their accounts.
 
-| Project | What to try | Live demo |
-| --- | --- | --- |
-| [**QuorumBench**](https://github.com/AshabaJasper/quorumbench) | Compare three text classifiers on 240 transfer questions. Change the voting rule and inspect the mistakes. | [Evaluate routing ↗](https://ashabajasper.github.io/AshabaJasper/quorumbench/) |
-| [**Shelfcast**](https://github.com/AshabaJasper/shelfcast) | Backtest weekly retail forecasts across eight product groups and see where repeating last week wins. | [Plan stock ↗](https://ashabajasper.github.io/AshabaJasper/shelfcast/) |
-| [**TillMatch**](https://github.com/AshabaJasper/tillmatch) | Investigate a UGX 1,500 settlement gap, separate fees from missing payouts and trace duplicate references. | [Review payments ↗](https://ashabajasper.github.io/AshabaJasper/tillmatch/) |
-| [**SpanRelay**](https://github.com/AshabaJasper/spanrelay) | Replay a document-processing incident and use the trace waterfall to distinguish timeouts from slow writes. | [Replay an incident ↗](https://ashabajasper.github.io/AshabaJasper/spanrelay/) |
+[**Browse all 47 client projects ↗**](https://ashabajasper.github.io/AshabaJasper/#client-work)
 
-## Selected projects
+## More projects on GitHub
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/AshabaJasper/Pave-struct">PaveStruct</a></h3>
-      <p>Pavement design system for civil engineers, following SATCC standards. A six-step workflow (climate, materials, traffic class, subgrade strength) with real-time structural-number calculations and interactive charts.</p>
-      <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=react,ts,vite" height="32" alt="React, TypeScript, Vite" /></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/AshabaJasper/SilverVibe-Fraternity">SilverVibe SACCO</a></h3>
-      <p>Interactive management platform for a savings and credit co-operative: admin dashboard, member portal, role-based views, and Recharts analytics. Demo frontend built for a Ugandan SACCO.</p>
-      <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=nextjs,ts,tailwind" height="32" alt="Next.js, TypeScript, Tailwind CSS" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/AshabaJasper/Bookstore-Inventory-API">Bookstore Inventory API</a></h3>
-      <p>RESTful inventory service for books, authors, categories, and orders, structured around layered architecture and modern software-construction practices. Containerised for deployment.</p>
-      <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=java,spring,docker" height="32" alt="Java, Spring Boot, Docker" /></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/AshabaJasper/SMART-DEBT-TRACKER">SMART Debt Tracker</a></h3>
-      <p>Privacy-first personal finance app: multi-debt tracking, payoff-strategy optimisation (snowball vs. avalanche), financial-health scoring, and cash-flow charts. All data stays in the browser.</p>
-      <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=react,js,tailwind" height="32" alt="React, JavaScript, Tailwind CSS" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/AshabaJasper/Handwriting-Recognition-in-Python">Handwriting Recognition</a></h3>
-      <p>Neural network trained on the A–Z handwritten-alphabet dataset to classify handwritten letters, with OpenCV image preprocessing and notebook-based evaluation.</p>
-      <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=python,tensorflow,opencv" height="32" alt="Python, TensorFlow, OpenCV" /></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/AshabaJasper/Medical-Diagnosis-with-Bayseian-Networks">Medical Diagnosis with Bayesian Networks</a></h3>
-      <p>Probabilistic model that reasons from observed symptoms to likely diagnoses, exploring conditional dependencies and inference in a Bayesian network.</p>
-      <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=python,sklearn" height="32" alt="Python, scikit-learn" /></a>
-    </td>
-  </tr>
-</table>
+- **Mobile** · [Akatabo](https://github.com/AshabaJasper/akatabo) tracks spending and mobile money fees offline. I led development on [Help Anonymous](https://github.com/AshabaJasper/Help_Anonymous_Project), a Flutter app for private peer support.
+- **Backend and systems** · [Bookstore Inventory API](https://github.com/AshabaJasper/Bookstore-Inventory-API) manages stock and orders with Spring Boot. [RAM Dashboard](https://github.com/AshabaJasper/ram-dashboard) tracks memory use by process in PowerShell.
+- **Machine learning** · [Handwriting Recognition](https://github.com/AshabaJasper/Handwriting-Recognition-in-Python) classifies handwritten letters. [Medical Diagnosis with Bayesian Networks](https://github.com/AshabaJasper/Medical-Diagnosis-with-Bayseian-Networks) is an educational notebook on probabilistic inference.
+- **Engineering and agriculture** · [PaveStruct](https://github.com/AshabaJasper/Pave-struct) calculates pavement design requirements. [Agrigrow](https://github.com/AshabaJasper/Agrigrow) pairs a marketplace prototype with SMS alerts for farmers.
+- **Finance** · [SilverVibe SACCO](https://github.com/AshabaJasper/SilverVibe-Fraternity) demonstrates separate member and administrator views. [SMART Debt Tracker](https://github.com/AshabaJasper/SMART-DEBT-TRACKER) compares repayment strategies in the browser.
 
-<p align="center"><a href="https://github.com/AshabaJasper?tab=repositories">All repositories ↗</a></p>
+[**Search 10 featured repositories ↗**](https://ashabajasper.github.io/AshabaJasper/#repositories) · [All GitHub repositories](https://github.com/AshabaJasper?tab=repositories)
+
+## Background
+
+I run [Persmon Technologies](https://persmontechnologies.com) and help build [Learnnovate](https://github.com/Learnnovate-Africa), a non-profit that teaches technology skills. I earned a BSc in Computer Science with First Class Honours from Uganda Christian University. My current interests include data engineering, MLOps and applied AI.
 
 ## Toolkit
 
@@ -116,8 +94,10 @@ These independent projects use public datasets and simulated workloads. Each dem
   </picture>
 </p>
 
-<sub>External cards show public activity only; private and organisation work is not counted.</sub>
+<sub>External cards show public activity only. Private and organisation work is excluded.</sub>
 
 ## Connect
 
-Open to collaboration on data, AI, and software projects — the fastest way to reach me is [email](mailto:ashabajasper@gmail.com) or [LinkedIn](https://www.linkedin.com/in/ashaba-jasper-joshua/).
+I’m open to opportunities in software engineering, data science and applied AI. Reach me by [email](mailto:ashabajasper@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/ashaba-jasper-joshua/).
+
+[**View my project portfolio ↗**](https://ashabajasper.github.io/AshabaJasper/) · [Personal website](https://ashabajasper.dev) · [X](https://x.com/ashaba_jasper) · [Google Developers](https://g.dev/ashaba_jasper) · [Vercel mirror](https://ashaba-demos.vercel.app/)
