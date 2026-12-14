@@ -7,12 +7,12 @@
   </a>
 </p>
 
-<h2 align="center"><a href="https://ashabajasper.github.io/AshabaJasper/">Explore my project portfolio ↗</a></h2>
+<h2 align="center"><a href="https://ashabajasper.github.io/AshabaJasper/">Explore my portfolio ↗</a></h2>
 
 <p align="center">
-  <strong><a href="https://ashabajasper.github.io/AshabaJasper/#demos">4 live demos</a></strong> &nbsp;·&nbsp;
-  <strong><a href="https://ashabajasper.github.io/AshabaJasper/#repositories">10 repositories</a></strong> &nbsp;·&nbsp;
-  <strong><a href="https://ashabajasper.github.io/AshabaJasper/#client-work">47 client projects</a></strong>
+  <strong><a href="https://ashabajasper.github.io/AshabaJasper/#demos">4&nbsp;demos</a></strong> ·
+  <strong><a href="https://ashabajasper.github.io/AshabaJasper/#repositories">10&nbsp;repos</a></strong> ·
+  <strong><a href="https://ashabajasper.github.io/AshabaJasper/#client-work">47&nbsp;client&nbsp;projects</a></strong>
 </p>
 
 I’m **Ashaba Joshua Jasper**, a software engineer and data scientist in Kampala, Uganda. I build software for East African businesses and non-profits, from hotel payment systems to tools for exploring Uganda’s census data.
