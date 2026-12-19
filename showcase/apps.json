@@ -1,0 +1,122 @@
+[
+  {
+    "name": "Delivery Route Planner",
+    "slug": "delivery-route-planner",
+    "group": "Business tools",
+    "summary": "Adjust a bakery deadline and van capacity to fit 24 stops. Replay the routes or print a run sheet for each driver.",
+    "stack": "TypeScript · React · Vite · Vitest",
+    "featured": true
+  },
+  {
+    "name": "Boda Delivery 3D",
+    "slug": "boda-delivery-3d",
+    "group": "Games and sport",
+    "summary": "Players deliver parcels by motorbike taxi across a low-poly lakeside town against a countdown clock.",
+    "stack": "TypeScript · React · Three.js · Vite",
+    "featured": true
+  },
+  {
+    "name": "Room Planner 3D",
+    "slug": "room-planner-3d",
+    "group": "Creative and data tools",
+    "summary": "Arrange furniture in 3D, check for blocked doors and print an itemised proposal in Ugandan shillings.",
+    "stack": "React · Three.js · TypeScript · Vite",
+    "featured": true
+  },
+  {
+    "name": "Safari Quote Builder",
+    "slug": "safari-quote-builder",
+    "group": "Business tools",
+    "summary": "Converts day-by-day safari costings in USD or UGX into a printable A4 guest proposal without supplier rates.",
+    "stack": "React · TypeScript · Vite · Vitest",
+    "featured": true
+  },
+  {
+    "name": "Cabinet Cut Planner",
+    "slug": "cabinet-cut-planner",
+    "group": "Business tools",
+    "summary": "Turns cabinet parts lists into sheet-by-sheet panel saw layouts with board count, UGX cost and cut order.",
+    "stack": "React · TypeScript · Vite · Web Workers",
+    "featured": false
+  },
+  {
+    "name": "Event Rental Manager",
+    "slug": "event-rental-manager",
+    "group": "Business tools",
+    "summary": "Blocks event rental bookings that would promise more chairs, tents or equipment than the yard has free.",
+    "stack": "React · TypeScript · Vite · Vitest",
+    "featured": false
+  },
+  {
+    "name": "Stock Reorder Planner",
+    "slug": "stock-reorder-planner",
+    "group": "Business tools",
+    "summary": "Turns stock levels and daily demand into budget-limited reorder quantities and printable supplier purchase orders.",
+    "stack": "TypeScript · React · Vite · Vitest",
+    "featured": false
+  },
+  {
+    "name": "Beat Sequencer",
+    "slug": "beat-sequencer",
+    "group": "Creative and data tools",
+    "summary": "Plays eight synthesised percussion and bass tracks through a 16-step browser sequencer with stereo WAV export.",
+    "stack": "TypeScript · React · Web Audio API · Web Workers",
+    "featured": false
+  },
+  {
+    "name": "CSV Compare",
+    "slug": "csv-compare",
+    "group": "Creative and data tools",
+    "summary": "Matches rows from two CSV exports by key column to show added, removed and changed records.",
+    "stack": "TypeScript · React · Vite · Vitest",
+    "featured": false
+  },
+  {
+    "name": "Subtitle Editor",
+    "slug": "subtitle-editor",
+    "group": "Creative and data tools",
+    "summary": "Fixes SRT and WebVTT subtitle timing and reading-speed problems in the browser against a local video.",
+    "stack": "React · TypeScript · Vite · Vitest",
+    "featured": false
+  },
+  {
+    "name": "Vector Drawing Editor",
+    "slug": "vector-drawing-editor",
+    "group": "Creative and data tools",
+    "summary": "Draw with shapes and type on a measured artboard, then export SVG, PNG or a print sheet.",
+    "stack": "React · TypeScript · Vite · SVG",
+    "featured": false
+  },
+  {
+    "name": "Bridge Builder",
+    "slug": "bridge-builder",
+    "group": "Games and sport",
+    "summary": "Build a bridge within budget and watch the beam colours change as a truck crosses.",
+    "stack": "TypeScript · React · Canvas 2D · Vitest",
+    "featured": false
+  },
+  {
+    "name": "Flight Challenge 3D",
+    "slug": "flight-challenge-3d",
+    "group": "Games and sport",
+    "summary": "Race a propeller plane through numbered gates above an island chain.",
+    "stack": "TypeScript · React · Three.js · Vite",
+    "featured": false
+  },
+  {
+    "name": "Football Tactics Board",
+    "slug": "football-tactics-board",
+    "group": "Games and sport",
+    "summary": "Animates keyframed football set plays for coaches on a full 105 × 68 m pitch.",
+    "stack": "TypeScript · React · SVG · Vitest",
+    "featured": false
+  },
+  {
+    "name": "Island Mini Golf 3D",
+    "slug": "island-mini-golf-3d",
+    "group": "Games and sport",
+    "summary": "Play six holes on floating islands, solo or with a second player on the same device.",
+    "stack": "TypeScript · React · Three.js · Vitest",
+    "featured": false
+  }
+]

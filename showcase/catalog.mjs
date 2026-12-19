@@ -58,12 +58,27 @@ function project({ slug, name, kind, sector, year, summary, stack, featured }) {
  </div></li>`;
 }
 
+function app({ slug, name, group, summary, stack, featured }) {
+  const href = "https://" + slug + "-ashaba.vercel.app/";
+  return `<li class="project${featured ? " feature" : ""}" data-type="${escape(group)}">
+  ${featured ? `<a class="preview" href="${href}" aria-label="Open ${escape(name)}"><img loading="lazy" width="1440" height="960" alt="" src="./screenshots/${slug}.webp"></a>` : ""}
+  <p class="meta">${escape(group)}</p>
+  <h3><a href="${href}">${escape(name)} ${arrow}</a></h3>
+  <p>${escape(summary)}</p><p class="stack">${escape(stack)}</p></li>`;
+}
+
 export async function catalog(demos) {
   const repos = await read("repositories.json"),
+    apps = await read("apps.json"),
     projects = await read("selected.json");
+  verify(apps, "slug", /^[a-z0-9-]+$/);
   verify(repos, "repo", /^[a-zA-Z0-9._-]+$/);
   verify(projects, "slug", /^[a-z0-9-]+$/);
   await mkdir("dist/screenshots", { recursive: true });
+  for (const row of apps.filter((item) => item.featured)) {
+    const file = "screenshots/" + row.slug + ".webp";
+    await copyFile(file, "dist/" + file);
+  }
   for (const row of projects) {
     if (!Object.hasOwn(kinds, row.kind))
       throw Error("Unknown project type: " + row.kind);
@@ -76,6 +91,13 @@ export async function catalog(demos) {
     <div class="heading"><h2>Open source</h2>
     <a href="https://github.com/AshabaJasper"><svg aria-hidden="true"><use href="#git"/></svg>View on GitHub ${arrow}</a></div>
     <div class="grid">${demos.join("\n")}</div>
+  </section>
+  <section class="collection" id="apps">
+    <div class="heading"><h2>Apps and games</h2>
+    <a href="https://practical-web-apps-ashaba.vercel.app/">View gallery ${arrow}</a></div>
+    ${tools([...new Set(apps.map((p) => p.group))], "apps")}
+    <ul class="projects grid" id="app-list">${apps.map(app).join("\n")}</ul>
+    <button class="more" hidden aria-controls="app-list" aria-expanded="false">Show all apps</button>
   </section>
   <section class="collection" id="projects">
     <h2>Selected projects</h2>

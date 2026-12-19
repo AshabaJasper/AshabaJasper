@@ -472,7 +472,10 @@ footer span {
     padding-left: 13px;
   }
 }
-@media (max-width: 830px) {
+#app-list .preview img {
+  aspect-ratio: 3 / 2;
+}
+@media (max-width: 940px) {
   header {
     flex-wrap: wrap;
     gap: 14px;
@@ -642,6 +645,9 @@ footer span {
   }
 }
 @media (max-width: 360px) {
+  nav {
+    font-size: 12px;
+  }
   .brand {
     font-size: 14px;
   }

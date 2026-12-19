@@ -13,6 +13,7 @@ for (const controls of document.querySelectorAll(".controls")) {
   const count = controls.querySelector("output");
   const empty = section.querySelector(".empty");
   const more = section.querySelector(".more");
+  const noun = section.id === "apps" ? "apps" : "projects";
   const normalize = (value) =>
     value
       .toLowerCase()
@@ -45,8 +46,8 @@ for (const controls of document.querySelectorAll(".controls")) {
     if (more) {
       more.hidden = !!filtering;
       more.textContent = expanded
-        ? "Show featured projects only ↑"
-        : "Show all " + items.length + " projects ↓";
+        ? "Show featured " + noun + " only ↑"
+        : "Show all " + items.length + " " + noun + " ↓";
       more.setAttribute("aria-expanded", String(expanded));
     }
   }
