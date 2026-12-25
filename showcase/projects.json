@@ -2,25 +2,155 @@
   {
     "slug": "quorumbench",
     "name": "QuorumBench",
-    "summary": "Test three classifiers on 240 banking questions and review misrouted cases.",
-    "commit": "382bcbe169d22e8afe2e8a7799687360b2f388ff"
+    "question": "Does a committee of models beat one model that is allowed to say \"not sure\"?",
+    "summary": "Three text classifiers vote on real banking support questions. The committee and the best single model may each pass their least certain questions to a person, and they are compared at the same workload.",
+    "result": "Result: no measurable gain. With both handling 220 of 240 questions, the committee gets 211 right and the best single model gets 212. The 95% interval for the gap is -4 to +3 answers.",
+    "tags": [
+      "Python",
+      "scikit-learn",
+      "TypeScript",
+      "React"
+    ],
+    "excerpts": [
+      {
+        "file": "pipeline/train.py",
+        "find": "def disjoint_training(",
+        "title": "Keep the test questions out of training",
+        "caption": "Before training, any training question that also appears in the test set is removed. Only the text is compared, so the labels cannot influence the split."
+      },
+      {
+        "file": "src/evaluate.ts",
+        "find": "export function decide(",
+        "title": "Accept the vote, or ask a person",
+        "caption": "An answer is accepted only when more than half of the models agree and their average score reaches the threshold. Otherwise the case goes to a person."
+      },
+      {
+        "file": "pipeline/analyze.py",
+        "find": "def errors_by_coverage(",
+        "title": "Count the errors at every level of coverage",
+        "caption": "Answers are sorted from most to least confident. The running total of errors shows what each extra accepted answer costs."
+      },
+      {
+        "file": "pipeline/analyze.py",
+        "find": "def paired_bootstrap(",
+        "title": "Check that a difference is not luck",
+        "caption": "The same questions are resampled many times and the comparison is repeated each time. The spread of the results gives a 95% interval."
+      }
+    ],
+    "commit": "5d61710a159c62e40ecef4d2713c60c214c52867"
   },
   {
     "slug": "shelfcast",
     "name": "Shelfcast",
-    "summary": "Compare retail forecasts across eight product groups and plan stock orders.",
-    "commit": "83cd634fc966b17c650909a2dff531050dace76d"
-  },
-  {
-    "slug": "tillmatch",
-    "name": "TillMatch",
-    "summary": "Trace a UGX 1,500 gap between a shop receipt and a mobile money payout.",
-    "commit": "7218497769eb760a30616cf821114480bd51a8cc"
+    "question": "Would a smarter forecast have beaten \"same as last week\"?",
+    "summary": "Week-by-week demand forecasts on a year of real retail sales, tested the way they would be used: only the past is visible, and a simple rule is the bar to beat.",
+    "result": "Result: the model beats \"same as last week\" in 4 of 8 product groups and the best simple rule in 2 of 8. Only the bags result is beyond chance, and it does not hold under a stricter rule for cancelled orders.",
+    "tags": [
+      "Python",
+      "scikit-learn",
+      "TypeScript",
+      "React"
+    ],
+    "excerpts": [
+      {
+        "file": "pipeline/backtest.py",
+        "find": "def features(",
+        "title": "Put every product family on one scale",
+        "caption": "Sales are divided by the recent median of the same product family. One model can then learn from large and small families together."
+      },
+      {
+        "file": "pipeline/backtest.py",
+        "find": "def forecast(",
+        "title": "Train on the past only",
+        "caption": "The model is fitted again for each week. The loop stops before the week being predicted, so no later sale can leak into the fit."
+      },
+      {
+        "file": "pipeline/backtest.py",
+        "find": "def radius(",
+        "title": "Turn past errors into a range",
+        "caption": "The width of the range around a forecast comes from the size of earlier errors for the same product family."
+      },
+      {
+        "file": "pipeline/evaluate.py",
+        "find": "def diebold_mariano(",
+        "title": "Test the model against the simple rule",
+        "caption": "This asks whether the gap in error between the model and the rule is larger than chance would explain."
+      }
+    ],
+    "commit": "609722875d431edaaea5914c05806209e1422459"
   },
   {
     "slug": "spanrelay",
     "name": "SpanRelay",
-    "summary": "Replay a document pipeline incident and pinpoint an OCR timeout.",
-    "commit": "5502342146094645d7f5df7707bee8ee7c85f7b8"
+    "question": "Which step made the service slow?",
+    "summary": "Finds the slow step in traces recorded from a small Python service that was broken on purpose. It measures the wait most requests stay under, the share that failed and how fast the failures use up the error budget.",
+    "result": "Result: the \"recognise text\" step took 124 ms in ordinary requests and 1.01 s in the slowest 5%. 240 of 3,212 requests failed, and the analysis names the step without being told when the fault was on.",
+    "tags": [
+      "Python",
+      "FastAPI",
+      "OpenTelemetry",
+      "TypeScript",
+      "React"
+    ],
+    "excerpts": [
+      {
+        "file": "src/telemetry.ts",
+        "find": "export function summarize(",
+        "title": "Measure the whole run",
+        "caption": "Three numbers describe the incident: the share of failed requests, how fast they use up the error budget, and the 95th percentile of the response time."
+      },
+      {
+        "file": "src/telemetry.ts",
+        "find": "export function selfTimes(",
+        "title": "Separate a step from the steps it waits for",
+        "caption": "A step looks slow when a step inside it is slow. This subtracts the time covered by child steps, and counts overlapping children once."
+      },
+      {
+        "file": "src/telemetry.ts",
+        "find": "export function rankStepsByGrowth(",
+        "title": "Name the step that changed",
+        "caption": "The slowest requests are compared with ordinary ones, step by step. The step whose own time grew the most comes first."
+      },
+      {
+        "file": "src/otlp.ts",
+        "find": "function readNanoseconds(",
+        "title": "Read timestamps without losing precision",
+        "caption": "Trace files store nanoseconds since 1970. That is too large for an exact JavaScript number, so the value is read as a big integer."
+      }
+    ],
+    "commit": "f989c4049bdd914d6f97bcbf0802087de543f13b"
+  },
+  {
+    "slug": "tillmatch",
+    "name": "TillMatch",
+    "question": "Why is the payout UGX 1,500 short?",
+    "summary": "Matches shop receipts against mobile money payouts in whole shillings and explains every gap.",
+    "result": "Result: on the generated sample week, 58 of 64 references are cleared by the rules and 6 are left for a person, with UGX 70,000 short and UGX 37,500 over.",
+    "tags": [
+      "TypeScript",
+      "React",
+      "SQLite"
+    ],
+    "excerpts": [
+      {
+        "file": "src/match.ts",
+        "find": "export function reconcile(",
+        "title": "Line up both sides by reference",
+        "caption": "Every reference from either side is visited, so a sale with no payout and a payout with no sale both appear in the result."
+      },
+      {
+        "file": "src/match.ts",
+        "find": "function classify(",
+        "title": "Give every gap one reason",
+        "caption": "The fee is added back before the two amounts are compared. Repeated references are never matched automatically, even when the totals balance."
+      },
+      {
+        "file": "cli/archive.ts",
+        "find": "export function archive(",
+        "title": "Save all of a batch, or none of it",
+        "caption": "The batch and its results are written in one database transaction. If any insert fails, everything is rolled back."
+      }
+    ],
+    "commit": "77496fbfb4b116fbdda6601fd8a656c1da48a832"
   }
 ]

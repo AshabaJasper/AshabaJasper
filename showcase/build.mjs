@@ -1,80 +1,126 @@
-import { readFile, writeFile, mkdir, copyFile, cp } from "node:fs/promises";
-import { execFileSync } from "node:child_process";
+import { copyFile, mkdir, rm, writeFile } from "node:fs/promises";
+import path from "node:path";
 import { build } from "vite";
-import { catalog, escape } from "./catalog.mjs";
+import { home } from "./catalog.mjs";
+import { deepDive } from "./deepdive.mjs";
+import { SITE, page } from "./page.mjs";
+import { LOCAL, getSource, pngSize, readProjects, warn, warnings } from "./sources.mjs";
 
-const projects = JSON.parse(await readFile("projects.json", "utf8"));
-await mkdir("dist", { recursive: true });
-const cards = [];
-for (const { slug, name, summary, commit } of projects) {
-  if (!/^[a-z]+$/.test(slug) || !/^[a-f0-9]{40}$/.test(commit))
-    throw Error("Invalid source pin");
-  const url = "https://github.com/AshabaJasper/" + slug;
-  const root = ".sources/" + slug;
-  await mkdir(root, { recursive: true });
-  const git = (...args) =>
-    execFileSync("git", args, { cwd: root, encoding: "utf8" });
-  git("init", "--quiet");
-  if (git("log", "-1", "--all", "--format=%H").trim() !== commit) {
-    git("fetch", "--depth=1", url + ".git", commit);
-    git("checkout", "--detach", commit);
-  }
-  if (
-    git("rev-parse", "HEAD").trim() !== commit ||
-    git("status", "--porcelain").trim()
-  )
-    throw Error("Expected clean, pinned source");
+// Every path below is relative to this folder, so the build works (and only ever deletes
+// this folder's dist) no matter where it is started from.
+process.chdir(import.meta.dirname);
+
+console.log(
+  LOCAL
+    ? `Local preview: reading the demos from ${LOCAL}. Links to code still use the pinned commits.`
+    : "Reading the demos from their pinned commits.",
+);
+await rm("dist", { recursive: true, force: true });
+await mkdir("dist/fonts", { recursive: true });
+
+const projects = await readProjects();
+const roots = {};
+for (const project of projects) {
+  const { slug } = project;
+  const root = (roots[slug] = await getSource(project));
   // The four React apps share one dependency lockfile here. Each repository also runs its own CI.
-  await build({
-    root,
-    base: "./",
-    configFile: false,
-    build: { outDir: "../../dist/" + slug, emptyOutDir: true },
-  });
-  await copyFile(root + "/docs/demo.png", "dist/" + slug + ".png");
-  await copyFile(root + "/LICENSE", "dist/" + slug + "/LICENSE.txt");
-  cards.push(`<article id="${slug}">
-    <a class="preview" href="./${slug}/" aria-label="Open ${escape(name)}"><img width="1080" height="680" loading="lazy" src="./${slug}.png" alt="${escape(name)} interface"></a>
-    <h3><a href="./${slug}/">${escape(name)}</a></h3>
-    <p>${escape(summary)}</p>
-    <div class="links">
-      <a class="primary" href="./${slug}/" aria-label="Run ${escape(name)} demo">Demo ↗</a>
-      <a href="${url}" aria-label="${escape(name)} source code"><svg aria-hidden="true"><use href="#git"/></svg>Code</a>
-      <a href="${url}/blob/${commit}/docs/design.md">Design notes</a>
-    </div>
-  </article>`);
+  try {
+    await build({
+      root,
+      base: "./",
+      configFile: false,
+      logLevel: "warn",
+      build: { outDir: path.resolve("dist", slug), emptyOutDir: true },
+    });
+    console.log(`Built ${slug}`);
+  } catch (error) {
+    if (!LOCAL) throw error;
+    warn(`${slug}: the demo does not build at the moment. ${error.message}`);
+    await mkdir("dist/" + slug, { recursive: true });
+  }
+  project.shot = await pngSize(root + "/docs/demo.png");
+  if (project.shot) await copyFile(root + "/docs/demo.png", `dist/${slug}.png`);
+  else if (LOCAL) warn(`${slug}: docs/demo.png is missing`);
+  else throw Error(slug + ": docs/demo.png is missing");
+  await copyFile(root + "/LICENSE", `dist/${slug}/LICENSE.txt`);
 }
 
-const tools = {
-  python: "Python",
-  pytorch: "PyTorch",
-  tensorflow: "TensorFlow",
-  postgresql: "Postgres",
-  typescript: "TypeScript",
-  react: "React",
-  flutter: "Flutter",
-  docker: "Docker",
-  git: "Git",
+const siteImage = {
+  path: "og.png",
+  alt: "Ashaba Joshua Jasper, data scientist and ML engineer in Kampala, Uganda",
 };
-await cp("icons", "dist/icons", { recursive: true });
-const icons = Object.entries(tools)
-  .map(
-    ([icon, name]) =>
-      `<li><img src="./icons/${icon}.svg" width="34" height="34" alt="">${escape(name)}</li>`,
-  )
-  .join("\n");
-const template = await readFile("template.html", "utf8");
 await writeFile(
   "dist/index.html",
-  template
-    .replace("<!--TOOLS-->", icons)
-    .replace("<!--COLLECTIONS-->", await catalog(cards)),
+  page({
+    title: "Ashaba Joshua Jasper: ML and data projects, with the working",
+    description:
+      "Machine learning and data projects by Ashaba Joshua Jasper, a data scientist and ML engineer in Kampala, Uganda, with live demos, explanations and code.",
+    route: "",
+    up: "./",
+    image: siteImage,
+    body: await home(projects),
+  }),
 );
-const font = "node_modules/@fontsource-variable/inter/";
-await copyFile(
-  font + "files/inter-latin-wght-normal.woff2",
-  "dist/inter.woff2",
+
+let diagrams = 0;
+for (const [i, project] of projects.entries()) {
+  const { slug, name, question, summary } = project;
+  await mkdir("dist/how/" + slug, { recursive: true });
+  const result = await deepDive(project, roots[slug], projects[(i + 1) % projects.length]);
+  diagrams += result.diagrams;
+  const og = await pngSize(`dist/${slug}/og.png`);
+  const ownImage = og?.width === 1200 && og?.height === 630;
+  if (!ownImage) warn(`${slug}: no 1200x630 public/og.png, so the site image is used`);
+  await writeFile(
+    `dist/how/${slug}/index.html`,
+    page({
+      title: `${name}: ${question}`,
+      description: summary,
+      route: `how/${slug}/`,
+      up: "../../",
+      image: ownImage ? { path: slug + "/og.png", alt: `${name}: ${question}` } : siteImage,
+      body: result.body,
+      scripts: result.diagrams ? ["diagrams.js"] : [],
+    }),
+  );
+}
+if (diagrams) {
+  await mkdir("dist/mermaid", { recursive: true });
+  await copyFile("node_modules/mermaid/dist/mermaid.min.js", "dist/mermaid/mermaid.min.js");
+  await copyFile("node_modules/mermaid/LICENSE", "dist/mermaid/LICENSE.txt");
+}
+
+// GitHub Pages serves 404.html for any missing address, so its links start from the site root.
+// That root is /AshabaJasper/ on GitHub Pages and / on Vercel, which sets VERCEL while it builds.
+const siteRoot = process.env.VERCEL ? "/" : new URL(SITE).pathname;
+await writeFile(
+  "dist/404.html",
+  page({
+    title: "Page not found: Ashaba Joshua Jasper",
+    description: "This page does not exist. Go to the list of projects.",
+    route: "",
+    indexed: false,
+    up: siteRoot,
+    image: siteImage,
+    body: `<section class="wrap missing"><h1>This page does not exist</h1><p class="lead">The address may be old or have a typing mistake.</p><p class="actions"><a class="button" href="${siteRoot}">See all projects</a></p></section>`,
+  }),
 );
-await copyFile(font + "LICENSE", "dist/OFL-Inter.txt");
-for (const file of ["site.css", "avatar.webp", "knot.js", "browse.js"])
+
+const fonts = "node_modules/@fontsource-variable/";
+await copyFile(fonts + "schibsted-grotesk/files/schibsted-grotesk-latin-wght-normal.woff2", "dist/fonts/schibsted.woff2");
+await copyFile(fonts + "jetbrains-mono/files/jetbrains-mono-latin-wght-normal.woff2", "dist/fonts/jetbrains-mono.woff2");
+await copyFile(fonts + "schibsted-grotesk/LICENSE", "dist/fonts/OFL-Schibsted-Grotesk.txt");
+await copyFile(fonts + "jetbrains-mono/LICENSE", "dist/fonts/OFL-JetBrains-Mono.txt");
+for (const file of ["site.css", "site.js", "diagrams.js", "avatar.webp", "favicon.svg", "og.png"])
   await copyFile(file, "dist/" + file);
+
+console.log(`Built ${projects.length} demos, ${projects.length} deep dives and the home page. Warnings: ${warnings.length}`);
+for (const message of warnings) console.log("  - " + message);
+
+// A published page with half a deep dive is worse than a failed build, so the build from
+// pinned commits stops on any warning. A local preview carries on, because work in
+// progress is expected to be incomplete.
+if (warnings.length && !LOCAL && process.env.SHOWCASE_ALLOW_WARNINGS !== "1") {
+  console.error("Stopped: fix the warnings above, or set SHOWCASE_ALLOW_WARNINGS=1 to build anyway.");
+  process.exit(1);
+}

@@ -3,17 +3,17 @@
     "slug": "pearl-insights",
     "name": "Pearl Insights",
     "summary": "Explore Uganda’s census, budgets and public services by district through interactive maps and an open data API.",
-    "kind": "system",
     "year": null,
-    "stack": ["React", "Vite"],
-    "sector": "Research",
-    "featured": true
+    "stack": [
+      "React",
+      "Vite"
+    ],
+    "sector": "Research"
   },
   {
     "slug": "hms",
     "name": "Hotel Management System (HMS)",
     "summary": "East African hotels can manage bookings, housekeeping and guest payments alongside a restaurant and bar point of sale that supports Mobile Money.",
-    "kind": "system",
     "year": 2026,
     "stack": [
       "Next.js",
@@ -24,14 +24,12 @@
       "Redis",
       "Docker"
     ],
-    "sector": "Hospitality",
-    "featured": true
+    "sector": "Hospitality"
   },
   {
     "slug": "oms",
     "name": "Operations Management System (OMS)",
     "summary": "A shared workspace for a professional services firm to track client projects, approvals, invoices, payroll and compliance.",
-    "kind": "system",
     "year": 2026,
     "stack": [
       "Next.js",
@@ -42,14 +40,12 @@
       "PostgreSQL",
       "Docker"
     ],
-    "sector": "Professional services",
-    "featured": true
+    "sector": "Professional services"
   },
   {
     "slug": "uganda-bookshop",
     "name": "Uganda Bookshop online store",
     "summary": "An online store for a Kampala bookshop founded in 1927. Readers can search the catalogue, order books and track purchases from their accounts.",
-    "kind": "ecommerce",
     "year": 2026,
     "stack": [
       "Next.js",
@@ -60,14 +56,12 @@
       "Drizzle ORM",
       "Docker"
     ],
-    "sector": "Retail and e-commerce",
-    "featured": true
+    "sector": "Retail and e-commerce"
   },
   {
     "slug": "sickle-cell-awards-voting",
     "name": "Sickle Cell Awards 2026 voting platform",
     "summary": "Public voting platform for the 1st National Sickle Cell Awards 2026, with one vote per person per category and a private staff results dashboard.",
-    "kind": "system",
     "year": 2026,
     "stack": [
       "Next.js",
@@ -78,434 +72,6 @@
       "Zod",
       "Docker"
     ],
-    "sector": "Events and NGOs",
-    "featured": true
-  },
-  {
-    "slug": "centenary-publishing",
-    "name": "Centenary Publishing House bookshop and inventory",
-    "summary": "Catalogue and online bookshop for a Ugandan Christian publisher, with cart and order tracking, plus an admin for inventory, orders, sales and customers.",
-    "kind": "system",
-    "year": 2026,
-    "stack": ["HTML", "CSS", "JavaScript", "Supabase"],
-    "sector": "Publishing",
-    "featured": false
-  },
-  {
-    "slug": "persmon-ems",
-    "name": "Persmon EMS",
-    "summary": "An internal system for Persmon that brings project tasks, deadlines, team chat, invoicing and payroll together across 29 modules.",
-    "kind": "system",
-    "year": 2026,
-    "stack": ["React", "Supabase", "Playwright"],
-    "sector": "Internal operations",
-    "featured": false
-  },
-  {
-    "slug": "excellent-shop",
-    "name": "Excellent Shop online store",
-    "summary": "Online store for an electronics and accessories shop, with categories, UGX and sale prices, and a list of its physical stores.",
-    "kind": "ecommerce",
-    "year": null,
-    "stack": ["WordPress", "WooCommerce"],
-    "sector": "Retail and e-commerce",
-    "featured": false
-  },
-  {
-    "slug": "berry-store",
-    "name": "Berry Store eyewear shop",
-    "summary": "Online shop for a Kampala eyewear boutique, with a browsable collection, a frame look builder and a cart that sends orders by WhatsApp.",
-    "kind": "ecommerce",
-    "year": null,
-    "stack": [],
-    "sector": "Retail and e-commerce",
-    "featured": false
-  },
-  {
-    "slug": "ishasha-junction-hotel",
-    "name": "Ishasha Junction Hotel website and bookings",
-    "summary": "Website for a safari hotel between Queen Elizabeth National Park and Bwindi, with live room availability, booking requests and a staff dashboard.",
-    "kind": "website",
-    "year": 2026,
-    "stack": ["PHP 8", "MySQL", "PHPMailer", "HTML", "CSS", "JavaScript"],
-    "sector": "Hospitality",
-    "featured": false
-  },
-  {
-    "slug": "namirembe-guest-house",
-    "name": "Namirembe Guest House website and admin",
-    "summary": "Website for a guesthouse on Namirembe hill in Kampala, covering rooms, dining and conference venues, with an admin console for bookings and content.",
-    "kind": "website",
-    "year": 2026,
-    "stack": [
-      "PHP 8",
-      "MySQL",
-      "HTML",
-      "CSS",
-      "JavaScript",
-      "Google Analytics 4"
-    ],
-    "sector": "Hospitality",
-    "featured": false
-  },
-  {
-    "slug": "gypsum-masters",
-    "name": "Gypsum Masters website",
-    "summary": "Business website for a Ugandan gypsum ceiling and interiors company, showing services and past work and collecting quote requests.",
-    "kind": "website",
-    "year": 2026,
-    "stack": ["HTML", "CSS", "JavaScript", "Netlify Forms"],
-    "sector": "Construction",
-    "featured": false
-  },
-  {
-    "slug": "terrazzo-masters",
-    "name": "Terrazzo Masters website",
-    "summary": "Marketing site for a Kampala terrazzo specialist, with services, a project portfolio, the team and quote requests.",
-    "kind": "website",
-    "year": 2026,
-    "stack": ["HTML", "CSS", "JavaScript", "Netlify Forms"],
-    "sector": "Construction",
-    "featured": false
-  },
-  {
-    "slug": "la-reine",
-    "name": "La Reine property and international engagement platform",
-    "summary": "Website for a Ugandan property management firm, covering six service lines and the Uganda@MIPIM 2026 campaign.",
-    "kind": "website",
-    "year": 2025,
-    "stack": ["HTML", "Tailwind CSS", "JavaScript"],
-    "sector": "Real estate",
-    "featured": false
-  },
-  {
-    "slug": "cchcl",
-    "name": "Church Commissioners Holding Company website",
-    "summary": "Corporate website for the Church of Uganda's investment company in Kampala, covering its portfolio, projects, subsidiaries, tenders and careers.",
-    "kind": "website",
-    "year": null,
-    "stack": [],
-    "sector": "Property",
-    "featured": false
-  },
-  {
-    "slug": "rf-energies",
-    "name": "RF Energies website",
-    "summary": "Website for RF Energy Resources Ltd, an energy and extractives advisory firm, presenting its services across oil and gas, mining, nuclear and renewables.",
-    "kind": "website",
-    "year": null,
-    "stack": [],
-    "sector": "Energy",
-    "featured": false
-  },
-  {
-    "slug": "decade",
-    "name": "Decade Tours website",
-    "summary": "Website for a Ugandan tour operator, with a tour search, destinations and packages with starting prices, trip customisation and a blog.",
-    "kind": "website",
-    "year": null,
-    "stack": ["Next.js"],
-    "sector": "Travel",
-    "featured": false
-  },
-  {
-    "slug": "bakerm-hotel",
-    "name": "Bakerm Hotel website",
-    "summary": "Website for a hotel in Wakiso, with room types, stay requests, offers, restaurant table reservations and event bookings.",
-    "kind": "website",
-    "year": null,
-    "stack": [],
-    "sector": "Hospitality",
-    "featured": false
-  },
-  {
-    "slug": "nabugabo-holiday-center",
-    "name": "Nabugabo Holiday Center website and bookings",
-    "summary": "Website for a lakeside holiday centre on Lake Nabugabo, Masaka, with cottages, camping, rates in UGX and an online booking page.",
-    "kind": "website",
-    "year": null,
-    "stack": ["React"],
-    "sector": "Hospitality",
-    "featured": false
-  },
-  {
-    "slug": "tower-of-hope",
-    "name": "Tower of Hope Children's Foundation website",
-    "summary": "Website for a child-welfare charity in Soroti, presenting its programmes and impact and inviting donations.",
-    "kind": "website",
-    "year": null,
-    "stack": [],
-    "sector": "Charity and NGOs",
-    "featured": false
-  },
-  {
-    "slug": "damac-charity",
-    "name": "DaMaC Charity website",
-    "summary": "Website for a community-based non-profit, covering its programmes, success stories and ways to donate, volunteer or partner.",
-    "kind": "website",
-    "year": null,
-    "stack": [],
-    "sector": "Charity and NGOs",
-    "featured": false
-  },
-  {
-    "slug": "khan-associates",
-    "name": "KHAN Associates website",
-    "summary": "Website for a firm of certified public accountants in Kampala, covering audit, tax and consulting services, the team and consultation bookings.",
-    "kind": "website",
-    "year": null,
-    "stack": ["Bootstrap"],
-    "sector": "Finance",
-    "featured": false
-  },
-  {
-    "slug": "finetouch-salon",
-    "name": "Finetouch Salon website",
-    "summary": "Website for a Kampala salon, listing its hair, nail, facial, spa and grooming services with a three-step appointment booking.",
-    "kind": "website",
-    "year": null,
-    "stack": [],
-    "sector": "Beauty",
-    "featured": false
-  },
-  {
-    "slug": "area-uganda",
-    "name": "AREA Uganda website",
-    "summary": "Website for the Association of Real Estate Agents Uganda, with membership applications, training, an agent verification search and its annual conference.",
-    "kind": "website",
-    "year": null,
-    "stack": [],
-    "sector": "Real estate",
-    "featured": false
-  },
-  {
-    "slug": "areis",
-    "name": "Africa Real Estate Investment Summit website",
-    "summary": "Event website for the Africa Real Estate Investment Summit 2025 in Kigali, with speakers, the agenda, ticket packages and registration.",
-    "kind": "website",
-    "year": null,
-    "stack": [],
-    "sector": "Events",
-    "featured": false
-  },
-  {
-    "slug": "mrco-advocates",
-    "name": "Mwesigwa Rukutana & Co. Advocates website",
-    "summary": "Website for a Kampala law firm, covering its practice areas, people, insights and careers, with a call to talk to a lawyer.",
-    "kind": "website",
-    "year": null,
-    "stack": [],
-    "sector": "Legal",
-    "featured": false
-  },
-  {
-    "slug": "archesian-construction",
-    "name": "Archesian Construction website",
-    "summary": "Website for an architecture, engineering and construction firm in Kampala, showing its disciplines and work, with project enquiries.",
-    "kind": "website",
-    "year": null,
-    "stack": [],
-    "sector": "Construction",
-    "featured": false
-  },
-  {
-    "slug": "munta-royal-college",
-    "name": "Munta Royal College website",
-    "summary": "Website for an O- and A-Level secondary school in Luweero, covering academics, admissions, student life and news, with online applications.",
-    "kind": "website",
-    "year": null,
-    "stack": [],
-    "sector": "Education",
-    "featured": false
-  },
-  {
-    "slug": "gods-elite-hostel",
-    "name": "God's Elite Boys' Hostel website",
-    "summary": "Website for a boys' hostel serving Mengo Senior School, with facilities, termly fees, parent testimonials and an application form.",
-    "kind": "website",
-    "year": null,
-    "stack": [],
-    "sector": "Education",
-    "featured": false
-  },
-  {
-    "slug": "acknog-travel",
-    "name": "Acknog Travel Services website",
-    "summary": "Website for a Ugandan travel company offering airport transfers, special hire, self-drive and ticketing, with bookings and quote requests.",
-    "kind": "website",
-    "year": null,
-    "stack": [],
-    "sector": "Travel",
-    "featured": false
-  },
-  {
-    "slug": "lyka-movers",
-    "name": "Lyka Movers website",
-    "summary": "Website for a Kampala moving company, with local, long-distance and packing services, pricing, bookings and quote requests.",
-    "kind": "website",
-    "year": null,
-    "stack": [],
-    "sector": "Logistics",
-    "featured": false
-  },
-  {
-    "slug": "blue-pearls",
-    "name": "Blue Pearls website",
-    "summary": "Website for an East African trucking and logistics company, presenting its services with quote requests.",
-    "kind": "website",
-    "year": null,
-    "stack": ["Bootstrap"],
-    "sector": "Logistics",
-    "featured": false
-  },
-  {
-    "slug": "global-tracking",
-    "name": "Global Tracking website",
-    "summary": "Website for a Kampala vehicle tracking and transport company, covering GPS tracking, vehicle hire, cargo and clearing services.",
-    "kind": "website",
-    "year": null,
-    "stack": ["Bootstrap", "jQuery"],
-    "sector": "Logistics",
-    "featured": false
-  },
-  {
-    "slug": "jeratha-international",
-    "name": "Jeratha International website",
-    "summary": "Website for a Ugandan transport company offering car hire, airport transfers, goods transport and tours.",
-    "kind": "website",
-    "year": null,
-    "stack": ["Bootstrap", "jQuery"],
-    "sector": "Transport",
-    "featured": false
-  },
-  {
-    "slug": "pagram-solutions",
-    "name": "Pagram Solutions website",
-    "summary": "Website for a transport and logistics company, with car hire daily rates, trucking, driver hire and a booking form.",
-    "kind": "website",
-    "year": null,
-    "stack": ["Bootstrap"],
-    "sector": "Transport",
-    "featured": false
-  },
-  {
-    "slug": "premier-property",
-    "name": "Premier Property Management website",
-    "summary": "Website for a Ugandan real estate company, covering property management, sales and lettings, investment advice and featured listings.",
-    "kind": "website",
-    "year": null,
-    "stack": ["Next.js"],
-    "sector": "Real estate",
-    "featured": false
-  },
-  {
-    "slug": "dwell-and-domain",
-    "name": "Dwell and Domain website",
-    "summary": "Website for an agency placing vetted maids, nannies, caregivers, cooks and security staff with households and institutions.",
-    "kind": "website",
-    "year": null,
-    "stack": [],
-    "sector": "Services",
-    "featured": false
-  },
-  {
-    "slug": "divine-flowers",
-    "name": "Divine Flowers website",
-    "summary": "Website for a landscaping, garden design and floral styling business, with services, a gallery, a journal and quote requests.",
-    "kind": "website",
-    "year": null,
-    "stack": [],
-    "sector": "Landscaping and florals",
-    "featured": false
-  },
-  {
-    "slug": "veganic-juice",
-    "name": "Veganic Juice and Tea website",
-    "summary": "Website for an event caterer serving juice, tea and coffee at weddings, graduations and other celebrations, with a priced menu and event booking.",
-    "kind": "website",
-    "year": null,
-    "stack": ["Bootstrap"],
-    "sector": "Food",
-    "featured": false
-  },
-  {
-    "slug": "bash-gadgets",
-    "name": "Bash Gadgets website",
-    "summary": "Website for a Kampala seller of used Samsung phones, with a price list, warranty claims and WhatsApp ordering.",
-    "kind": "website",
-    "year": null,
-    "stack": [],
-    "sector": "Retail and e-commerce",
-    "featured": false
-  },
-  {
-    "slug": "jejjosa",
-    "name": "Jejjosa & Company website",
-    "summary": "Website for a Kampala furniture manufacturer, showing home, office and school collections, with free quote requests.",
-    "kind": "website",
-    "year": null,
-    "stack": [],
-    "sector": "Furniture",
-    "featured": false
-  },
-  {
-    "slug": "pro-bono",
-    "name": "Pro Bono Initiative website",
-    "summary": "Website for a youth-led non-profit working across health, women, environment and education, with a book club, podcasts and a gallery.",
-    "kind": "website",
-    "year": null,
-    "stack": ["Bootstrap", "jQuery"],
-    "sector": "Charity and NGOs",
-    "featured": false
-  },
-  {
-    "slug": "damola",
-    "name": "DAMOLA UG website",
-    "summary": "Website for a Kampala marketing agency offering influencer marketing, social media, content, analytics and bulk SMS.",
-    "kind": "website",
-    "year": null,
-    "stack": [],
-    "sector": "Media",
-    "featured": false
-  },
-  {
-    "slug": "lawyers-hand-africa",
-    "name": "Lawyers Hand Africa website",
-    "summary": "Website for a youth-led NGO giving free legal aid and civic education in Uganda, with its programmes, impact figures and donations.",
-    "kind": "website",
-    "year": null,
-    "stack": [],
-    "sector": "Charity and NGOs",
-    "featured": false
-  },
-  {
-    "slug": "cityryder-boda",
-    "name": "CityRyder Boda",
-    "summary": "Boda boda booking app for Kampala that connects riders and passengers, with live GPS tracking, in-app payments and driver ratings.",
-    "kind": "mobile",
-    "year": 2025,
-    "stack": ["React Native", "GPS", "Mobile Money"],
-    "sector": "Transport",
-    "featured": false
-  },
-  {
-    "slug": "enosecure",
-    "name": "Enosecure Parental Control",
-    "summary": "Family safety app with content filtering, screen-time limits, location and real-time alerts for parents.",
-    "kind": "mobile",
-    "year": 2025,
-    "stack": ["Android", "iOS"],
-    "sector": "Cybersecurity",
-    "featured": false
-  },
-  {
-    "slug": "uganda-youth-praise",
-    "name": "Uganda Youth Praise",
-    "summary": "Worship and community app for Uganda's youth, with song libraries, event calendars, live streaming and a prayer-request network.",
-    "kind": "mobile",
-    "year": 2025,
-    "stack": ["Flutter", "Firebase"],
-    "sector": "Media and faith",
-    "featured": false
+    "sector": "Events and NGOs"
   }
 ]

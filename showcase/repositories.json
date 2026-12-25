@@ -1,10 +1,24 @@
 [
   {
+    "repo": "Handwriting-Recognition-in-Python",
+    "name": "Handwriting Recognition",
+    "group": "Machine learning",
+    "stack": "Python · Keras · OpenCV",
+    "summary": "A neural network for recognising handwritten letters. The Python script covers image preparation and classification on the A-Z dataset."
+  },
+  {
+    "repo": "Medical-Diagnosis-with-Bayseian-Networks",
+    "name": "Medical Diagnosis with Bayesian Networks",
+    "group": "Machine learning",
+    "stack": "Python · Jupyter",
+    "summary": "An educational notebook exploring how a Bayesian network represents uncertainty and relationships between health variables."
+  },
+  {
     "repo": "Help_Anonymous_Project",
     "name": "Help Anonymous",
     "group": "Mobile",
     "stack": "Flutter · Firebase",
-    "summary": "I led development on this team project for anonymous peer support, private conversations and access to mental health resources."
+    "summary": "Flutter and Firebase app for anonymous peer support (final-year project)."
   },
   {
     "repo": "akatabo",
@@ -26,20 +40,6 @@
     "group": "Backend",
     "stack": "Java · Spring Boot · Docker",
     "summary": "A REST API for books, authors, categories and orders. Its layered design separates the business rules from request handling and storage."
-  },
-  {
-    "repo": "Handwriting-Recognition-in-Python",
-    "name": "Handwriting Recognition",
-    "group": "Machine learning",
-    "stack": "Python · Keras · OpenCV",
-    "summary": "A neural network for recognising handwritten letters. The Python script covers image preparation and classification on the A–Z dataset."
-  },
-  {
-    "repo": "Medical-Diagnosis-with-Bayseian-Networks",
-    "name": "Medical Diagnosis with Bayesian Networks",
-    "group": "Machine learning",
-    "stack": "Python · Jupyter",
-    "summary": "An educational notebook exploring how a Bayesian network represents uncertainty and relationships between health variables."
   },
   {
     "repo": "SilverVibe-Fraternity",

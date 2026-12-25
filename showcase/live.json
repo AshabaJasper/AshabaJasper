@@ -1,0 +1,24 @@
+[
+  {
+    "name": "Pearl AI",
+    "title": "Can an assistant answer questions about a district without making up a number?",
+    "summary": "A question-answering assistant for Uganda's districts that only answers from the site's own data, and checks every number before it shows an answer. It is part of Pearl Insights, Uganda's civic data atlas. I am the sole designer and engineer.",
+    "links": [
+      { "text": "Live", "href": "https://pearl-insights.org/ai", "label": "Open Pearl AI, live" },
+      { "text": "Site", "href": "https://pearl-insights.org", "label": "Open the Pearl Insights site" }
+    ],
+    "tags": ["Node", "Fastify", "Gemini API", "React", "Vite"],
+    "steps": [
+      ["Guard", "Strips personal data and rejects prompt injection."],
+      ["Router", "Matches the district, indicator and service. Off-topic questions are refused with no model call."],
+      ["Retrieval", "Rules pick only the records the question needs. There are no embeddings and no vector database."],
+      ["Model", "One Gemini call, with a JSON schema for the reply."],
+      ["Judge", "Fixed code, not a model. It extracts every figure in the draft and requires a match in the records. Unsupported facts are removed, or the answer is refused."]
+    ],
+    "facts": [
+      ["Evaluation", "56 golden questions run offline with no API key. A correct draft must pass the judge, and a draft with invented numbers must fail."],
+      ["Operations", "Answers are cached by question, district, language, data version and model. A ledger records the cost of each question, with daily and monthly budget caps and a kill switch."],
+      ["Data", "The 2024 census, mapped public services, and national and local government budgets. The budget pipeline sums 27,658 line items and matches the official total to within UGX 115."]
+    ]
+  }
+]
