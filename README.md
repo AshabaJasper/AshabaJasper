@@ -2,15 +2,14 @@
   <a href="https://ashabajasper.github.io/AshabaJasper/">
     <picture>
       <source media="(max-width: 600px)" srcset="./assets/hero-mobile.svg" />
-      <img width="100%" src="./assets/hero.svg" alt="Ashaba Joshua Jasper — Open my project portfolio" />
+      <img width="100%" src="./assets/hero.svg" alt="Ashaba Joshua Jasper. Data science, AI and ML, software. Open my project portfolio." />
     </picture>
   </a>
 </p>
 
 <p align="center">
-  <strong>Software engineer &amp; data scientist · Kampala,&nbsp;Uganda</strong><br />
-  I run <a href="https://persmontechnologies.com">Persmon Technologies</a> and help build <a href="https://github.com/Learnnovate-Africa">Learnnovate</a>.<br />
-  <sub>BSc Computer Science · First Class Honours · Uganda Christian University</sub>
+  <strong>Data scientist and ML engineer · Kampala,&nbsp;Uganda</strong><br />
+  I run <a href="https://persmontechnologies.com">Persmon Technologies</a> and help build <a href="https://github.com/Learnnovate-Africa">Learnnovate</a>.
 </p>
 
 <p align="center">
@@ -21,56 +20,65 @@
   <a href="https://g.dev/ashaba_jasper"><img src="https://img.shields.io/badge/Google_Developers-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Developer profile" /></a>
 </p>
 
-## Live apps and games
+## Featured
 
-[Explore the gallery](https://practical-web-apps-ashaba.vercel.app/) · [Search by technology](https://ashabajasper.github.io/AshabaJasper/#apps) · [Client work](https://ashabajasper.dev/work) · [Code directory](https://ashabajasper.github.io/AshabaJasper/#repositories)
+<p align="center">
+  <a href="https://pearl-insights.org/ai">
+    <picture>
+      <source media="(max-width: 660px), (min-width: 768px) and (max-width: 945px)" srcset="./assets/pearl-ai-mobile.svg" />
+      <img width="100%" src="./assets/pearl-ai.svg" alt="Pearl AI. Ask a question about any district in Uganda. Code checks every figure in the answer against the data before the answer is shown. Five stages: guard, router, retrieval, model, judge." />
+    </picture>
+  </a>
+</p>
 
-Try [Delivery Route Planner](https://delivery-route-planner-ashaba.vercel.app/). Two deliveries miss the schedule. Adjust the bakery deadline and van capacity, then replay the routes to see all 24 stops.
+## Four questions, answered with data
 
-| Business tools | Creative and data tools | Games and sport |
-| --- | --- | --- |
-| [Stock Reorder Planner](https://stock-reorder-planner-ashaba.vercel.app/) | [Beat Sequencer](https://beat-sequencer-ashaba.vercel.app/) | [Boda Delivery 3D](https://boda-delivery-3d-ashaba.vercel.app/) |
-| [Delivery Route Planner](https://delivery-route-planner-ashaba.vercel.app/) | [Room Planner 3D](https://room-planner-3d-ashaba.vercel.app/) | [Island Mini Golf 3D](https://island-mini-golf-3d-ashaba.vercel.app/) |
-| [Safari Quote Builder](https://safari-quote-builder-ashaba.vercel.app/) | [Vector Drawing Editor](https://vector-drawing-editor-ashaba.vercel.app/) | [Flight Challenge 3D](https://flight-challenge-3d-ashaba.vercel.app/) |
-| [Event Rental Manager](https://event-rental-manager-ashaba.vercel.app/) | [Subtitle Editor](https://subtitle-editor-ashaba.vercel.app/) | [Bridge Builder](https://bridge-builder-ashaba.vercel.app/) |
-| [Cabinet Cut Planner](https://cabinet-cut-planner-ashaba.vercel.app/) | [CSV Compare](https://csv-compare-ashaba.vercel.app/) | [Football Tactics Board](https://football-tactics-board-ashaba.vercel.app/) |
+<p align="center">
+  <a href="https://ashabajasper.github.io/AshabaJasper/quorumbench/">
+    <picture>
+      <source media="(max-width: 660px), (min-width: 768px) and (max-width: 945px)" srcset="./assets/card-quorumbench-mobile.svg" />
+      <img width="100%" src="./assets/card-quorumbench.svg" alt="QuorumBench. Does a committee of models beat one model that may say “not sure”? No: 211 right against 212, with a chart of all 240 test questions." />
+    </picture>
+  </a>
+</p>
 
-## Open source
+<p align="center">
+  <a href="https://ashabajasper.github.io/AshabaJasper/shelfcast/">
+    <picture>
+      <source media="(max-width: 660px), (min-width: 768px) and (max-width: 945px)" srcset="./assets/card-shelfcast-mobile.svg" />
+      <img width="100%" src="./assets/card-shelfcast.svg" alt="Shelfcast. Would a smarter forecast have beaten “same as last week”? In 4 of 8 product groups, with a chart of the change for each group." />
+    </picture>
+  </a>
+</p>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://ashabajasper.github.io/AshabaJasper/quorumbench/"><img width="100%" src="./assets/quorumbench.png" alt="QuorumBench preview" /></a>
-      <p><strong><a href="https://ashabajasper.github.io/AshabaJasper/quorumbench/">QuorumBench</a></strong></p>
-      <p>Test three classifiers on 240 banking questions.</p>
-      <a href="https://ashabajasper.github.io/AshabaJasper/quorumbench/">Demo</a> · <a href="https://github.com/AshabaJasper/quorumbench">Code</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://ashabajasper.github.io/AshabaJasper/shelfcast/"><img width="100%" src="./assets/shelfcast.png" alt="Shelfcast preview" /></a>
-      <p><strong><a href="https://ashabajasper.github.io/AshabaJasper/shelfcast/">Shelfcast</a></strong></p>
-      <p>Backtest 24 weeks of retail sales forecasts.</p>
-      <a href="https://ashabajasper.github.io/AshabaJasper/shelfcast/">Demo</a> · <a href="https://github.com/AshabaJasper/shelfcast">Code</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://ashabajasper.github.io/AshabaJasper/tillmatch/"><img width="100%" src="./assets/tillmatch.png" alt="TillMatch preview" /></a>
-      <p><strong><a href="https://ashabajasper.github.io/AshabaJasper/tillmatch/">TillMatch</a></strong></p>
-      <p>Trace a UGX 1,500 gap in a mobile money payout.</p>
-      <a href="https://ashabajasper.github.io/AshabaJasper/tillmatch/">Demo</a> · <a href="https://github.com/AshabaJasper/tillmatch">Code</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://ashabajasper.github.io/AshabaJasper/spanrelay/"><img width="100%" src="./assets/spanrelay.png" alt="SpanRelay preview" /></a>
-      <p><strong><a href="https://ashabajasper.github.io/AshabaJasper/spanrelay/">SpanRelay</a></strong></p>
-      <p>Replay an incident to pinpoint an OCR timeout.</p>
-      <a href="https://ashabajasper.github.io/AshabaJasper/spanrelay/">Demo</a> · <a href="https://github.com/AshabaJasper/spanrelay">Code</a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://ashabajasper.github.io/AshabaJasper/spanrelay/">
+    <picture>
+      <source media="(max-width: 660px), (min-width: 768px) and (max-width: 945px)" srcset="./assets/card-spanrelay-mobile.svg" />
+      <img width="100%" src="./assets/card-spanrelay.svg" alt="SpanRelay. Which step made the service slow? “Recognise text”: 124 ms in ordinary requests and 1.01 s in the slowest 5%, with both requests drawn on one scale." />
+    </picture>
+  </a>
+</p>
 
-<p align="center"><a href="https://ashabajasper.github.io/AshabaJasper/#repositories">Browse more repositories ↗</a></p>
+<p align="center">
+  <a href="https://ashabajasper.github.io/AshabaJasper/tillmatch/">
+    <picture>
+      <source media="(max-width: 660px), (min-width: 768px) and (max-width: 945px)" srcset="./assets/card-tillmatch-mobile.svg" />
+      <img width="100%" src="./assets/card-tillmatch.svg" alt="TillMatch. Why is the payout UGX 1,500 short? 49,500 was due and 48,000 arrived. Rules clear 58 of 64 references and leave 6 for a person." />
+    </picture>
+  </a>
+</p>
 
-## Selected projects
+<p align="center">
+  Code:
+  <a href="https://github.com/AshabaJasper/quorumbench">QuorumBench</a> ·
+  <a href="https://github.com/AshabaJasper/shelfcast">Shelfcast</a> ·
+  <a href="https://github.com/AshabaJasper/spanrelay">SpanRelay</a> ·
+  <a href="https://github.com/AshabaJasper/tillmatch">TillMatch</a> ·
+  <strong><a href="https://ashabajasper.github.io/AshabaJasper/">Full portfolio</a></strong>
+</p>
+
+## Client and product work
 
 <table>
   <tr>
@@ -110,9 +118,43 @@ Try [Delivery Route Planner](https://delivery-route-planner-ashaba.vercel.app/).
   </tr>
 </table>
 
-<p align="center"><strong><a href="https://ashabajasper.github.io/AshabaJasper/">Browse my full portfolio ↗</a></strong></p>
+## Apps and games to try
 
-## Tools & technologies
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://delivery-route-planner-ashaba.vercel.app/"><img width="100%" src="./assets/apps/delivery-route-planner.webp" alt="Delivery Route Planner preview" /></a>
+      <p><strong><a href="https://delivery-route-planner-ashaba.vercel.app/">Delivery Route Planner</a></strong><br />Adjust a bakery deadline and van capacity to fit 24 stops, then replay the routes.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://boda-delivery-3d-ashaba.vercel.app/"><img width="100%" src="./assets/apps/boda-delivery-3d.webp" alt="Boda Delivery 3D preview" /></a>
+      <p><strong><a href="https://boda-delivery-3d-ashaba.vercel.app/">Boda Delivery 3D</a></strong><br />Deliver parcels by motorbike taxi against the clock.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://room-planner-3d-ashaba.vercel.app/"><img width="100%" src="./assets/apps/room-planner-3d.webp" alt="Room Planner 3D preview" /></a>
+      <p><strong><a href="https://room-planner-3d-ashaba.vercel.app/">Room Planner 3D</a></strong><br />Arrange furniture in 3D and print a priced proposal.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://safari-quote-builder-ashaba.vercel.app/"><img width="100%" src="./assets/apps/safari-quote-builder.webp" alt="Safari Quote Builder preview" /></a>
+      <p><strong><a href="https://safari-quote-builder-ashaba.vercel.app/">Safari Quote Builder</a></strong><br />Turn day-by-day costings into a guest proposal.</p>
+    </td>
+  </tr>
+</table>
+
+<p align="center"><a href="https://practical-web-apps-ashaba.vercel.app/">All 15 apps and games</a> · <a href="https://ashabajasper.dev/work">Client work</a> · <a href="https://ashabajasper.github.io/AshabaJasper/#repositories">Code directory</a></p>
+
+## Teaching and study
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 660px), (min-width: 768px) and (max-width: 945px)" srcset="./assets/teaching-mobile.svg" />
+    <img width="100%" src="./assets/teaching.svg" alt="Teaching and study. 200+ learners reached with Learnnovate. 100+ students led as Google Developer Student Club Lead. Top 100 in Africa, Google Developer Community for ML and Cloud. First Class, BSc Computer Science, GPA 4.62 of 5.0, Uganda Christian University." />
+  </picture>
+</p>
+
+## Tools
 
 <table align="center">
   <tr>
